@@ -5,6 +5,7 @@ Overview 📋
 This project analyzes the UCI Heart Disease dataset to explore relationships between patient characteristics and heart disease outcomes. The analysis examines various health indicators including cholesterol levels, age, blood pressure, and heart rate.
 
 Dataset Details 📊
+
 Source: UCI Heart Disease Dataset
 
 File: heart_disease_uci.csv
@@ -44,6 +45,7 @@ Features:
 ⚠️ num - Heart disease presence (0 = no disease, 1-4 = disease severity)
 
 Project Goals 🎯
+
 🧹 Perform data cleaning and handle missing values
 
 🔍 Conduct exploratory data analysis (EDA) on feature distributions
@@ -55,6 +57,7 @@ Project Goals 🎯
 📋 Generate statistical summaries of key metrics
 
 Analysis Performed 🔬
+
 🧼 Data Preprocessing: Handled missing values using median (numerical) and mode (categorical) imputation
 
 📐 Statistical Analysis: Calculated mean, median, and standard deviation for numerical features
@@ -64,6 +67,7 @@ Analysis Performed 🔬
 🎨 Visualizations: Created histograms, scatter plots, line plots, and bar charts
 
 Tools & Libraries 🛠️
+
 🐍 Python 3.x
 
 🐼 Pandas for data manipulation
@@ -71,6 +75,7 @@ Tools & Libraries 🛠️
 📊 Matplotlib and Seaborn for visualization
 
 Key Insights 💡
+
 📈 Cholesterol and maximum heart rate show identifiable trends with age
 
 👥 Heart disease prevalence varies by sex and age group
@@ -78,11 +83,14 @@ Key Insights 💡
 🔗 Moderate correlations exist between certain features and disease presence
 
 Getting Started 🚀
+
 bash
+
 # Clone the repository
 git clone [repository-url]
 
 # Install dependencies
+
 pip install pandas matplotlib seaborn
 
 # Run analysis
